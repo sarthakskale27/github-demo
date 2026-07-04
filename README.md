@@ -1,3 +1,4 @@
 # github-demo
 this is my first git repository
-author - Sarthak Kale
+<br>
+Author - Sarthak Kale
